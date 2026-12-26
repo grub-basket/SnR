@@ -46,7 +46,12 @@ shuffles them, and asks you to identify each one out of context.
 
 ## Install
 
-There is no Community Plugins store listing yet. Two install paths:
+### From the community store
+
+Install it from the
+[Slide and Reveal store page](https://community.obsidian.md/plugins/slide-and-reveal),
+or in Obsidian go to **Settings → Community plugins → Browse**, search
+for "Slide and Reveal", then install and enable it.
 
 ### Manual install
 
@@ -75,7 +80,7 @@ There is no Community Plugins store listing yet. Two install paths:
    URL for this repo.
 3. BRAT will fetch the latest release and keep it updated.
 
-Either way, after enabling: right-click any folder in the file explorer
+Whichever way you install it, after enabling: right-click any folder in the file explorer
 and pick **Open Slide and Reveal here**, or use the command palette:
 *Slide and Reveal: Open Last Folder* / *Pick Folder*.
 
